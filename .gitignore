@@ -1,0 +1,16 @@
+# --- Angular / Node ---
+node_modules/
+dist/
+.angular/
+coverage/
+*.log
+
+# --- .NET / Visual Studio ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# --- Misc ---
+**/wwwroot/lib/
